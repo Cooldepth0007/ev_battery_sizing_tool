@@ -1,0 +1,16 @@
+{
+    "auxiliary_power_w": 500,
+    "driveline_efficiency_pct": 90,
+    "vehicle_range_km": 200,
+    "target_pack_voltage_v": 400,
+    "energy_consumption_wh_per_km": 150,
+    "motor_peak_power_kw": 100,
+    "motor_continuous_power_kw": 50,
+    "cell_capacity_ah": 50,
+    "cell_nominal_voltage_v": 3.7,
+    "cell_min_voltage_v": 3.0,
+    "cell_max_voltage_v": 4.2,
+    "allowable_c_rate": 2,
+    "min_soc_pct": 10,
+    "max_soc_pct": 90
+}
